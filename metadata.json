@@ -1,0 +1,8 @@
+{
+  "name": "Frontier Royale",
+  "description": "A full 3D Battle Royale game in Three.js featuring Frontier Island, weapons, building, vehicles, AI bots, and a shrinking storm.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
